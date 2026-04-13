@@ -1,0 +1,9 @@
+Phân thích yêu cầu đề bài
+
+
+- trong đoạn code vi phạm vào nguyên tác DRY do việc trong controller bị phifng to do việc khởi tạo mới danh sách
+
+-sau này lên tầm 20 trang thì rất khó bảo trì nên phải sử lý cách khác
+C1 : đối với các kiểu dữ liệu đơn giản có thể để là @ModelAttribute
+C2 : các kiểu dữ liệu phức tạp hơn thì nên khai báo trong model và tạo danh sách bên phía repository và đưa sang service để sử lý dữ liệu
+
